@@ -5,13 +5,15 @@
 We give a written proof of Hofmann's even-subsequence conjecture in OEIS A392003 (rev. 30, Formula), also established in Genbox's formal proof, and the formulas of Barker and Yurramendi in Price's A266753 (rev. 49, Formula). The central word at time n >= 1 in single-seed Rule 163 is 100(10)^(n-1), with every exterior cell equal to 1. Reading the same word in base ten also proves the conjectured recurrence and generating functions of Barker and Spezia in A266752. For an arbitrary nonempty finite seed, we determine both extreme zero positions at every positive time, bound the time for each site to stabilize in a left-moving frame, and describe the limiting row by the blocks 01 and 001.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.25309531](https://doi.org/10.5281/zenodo.25309531)
+- Concept DOI: [https://doi.org/10.5281/zenodo.25309530](https://doi.org/10.5281/zenodo.25309530)
 - License: CC-BY-4.0
 - Version: 2
 - Mathesis record: [rule-163](https://mathesis-omega-research.apps.chrono-ai.fun/papers/rule-163?version=2)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). Finite seeds in Rule 163 and conjectures of Hofmann, Barker, Yurramendi and Spezia. Mathesis, version 2. https://mathesis-omega-research.apps.chrono-ai.fun/papers/rule-163?version=2
+Haobo Ma, Wenlin Zhang (2026). Finite seeds in Rule 163 and conjectures of Hofmann, Barker, Yurramendi and Spezia. Mathesis, version 2. https://doi.org/10.5281/zenodo.25309531
 
 ## Statement progress
 
