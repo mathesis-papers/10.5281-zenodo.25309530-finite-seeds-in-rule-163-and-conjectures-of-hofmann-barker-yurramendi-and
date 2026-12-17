@@ -1,0 +1,5 @@
+Rule 163: times 0–300, 272405 cell states in the exact dependency windows.
+Bases 2, 3 and 10: values, recurrences and ordinary series coefficients through degree 300.
+Even subsequence and companion identities: indices 1–300; decimal exponential series: degrees 0–300.
+Finite seeds: 1022 initial rows, times 0–20, 1609650 cell states.
+Checked extreme zeros, stabilization bounds, limiting blocks and same-parity zero sets.

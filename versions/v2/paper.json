@@ -1,0 +1,69 @@
+{
+  "files": {
+    "pdf": {
+      "bytes": 66561,
+      "matches_public": true,
+      "path": "paper.pdf",
+      "public_sha256": "d5dd2b6430c4ca5e4ed110a4c97f0089594465114fc63ee05e363d9ca20d79fb",
+      "sha256": "d5dd2b6430c4ca5e4ed110a4c97f0089594465114fc63ee05e363d9ca20d79fb"
+    },
+    "source": {
+      "bytes": 9134,
+      "matches_public": true,
+      "path": "source.archive",
+      "public_sha256": "4ac5004aa02e528df2682c6176bab6429ef3a9811571a81557bb03fa4fb6e40d",
+      "sha256": "4ac5004aa02e528df2682c6176bab6429ef3a9811571a81557bb03fa4fb6e40d"
+    }
+  },
+  "source_identity": "Mathesis public projection",
+  "work": {
+    "abstract_text": "We give a written proof of Hofmann's even-subsequence conjecture in OEIS A392003 (rev. 30, Formula), also established in Genbox's formal proof, and the formulas of Barker and Yurramendi in Price's A266753 (rev. 49, Formula). The central word at time n >= 1 in single-seed Rule 163 is 100(10)^(n-1), with every exterior cell equal to 1. Reading the same word in base ten also proves the conjectured recurrence and generating functions of Barker and Spezia in A266752. For an arbitrary nonempty finite seed, we determine both extreme zero positions at every positive time, bound the time for each site to stabilize in a left-moving frame, and describe the limiting row by the blocks 01 and 001.",
+    "authors": [
+      {
+        "affiliation": "ChronoAI Pte Ltd, Singapore",
+        "name": "Haobo Ma"
+      },
+      {
+        "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+        "name": "Wenlin Zhang"
+      }
+    ],
+    "concept_doi": null,
+    "current_version": 2,
+    "doi": null,
+    "kind": "note",
+    "lean_source": {
+      "revision": "d9193f3ab956aab93222e42d03f94aac3d1f5bc0",
+      "url": "https://github.com/the-omega-institute/trureturing/blob/d9193f3ab956aab93222e42d03f94aac3d1f5bc0/D5/S3/StatisticalMechanics/CellularAutomata/Rule163EvenSubsequence.lean"
+    },
+    "license": "CC-BY-4.0",
+    "msc": [],
+    "pdf": {
+      "bytes": 66561,
+      "sha256": "d5dd2b6430c4ca5e4ed110a4c97f0089594465114fc63ee05e363d9ca20d79fb",
+      "url": "/api/v1/collected-papers/rule-163/files/pdf?version=2"
+    },
+    "previous_version": null,
+    "publication": "public",
+    "published_on": "2026-12-17T08:12:59.143919583Z",
+    "record": "rule-163",
+    "repository_name": "10.5281-zenodo.25309530-finite-seeds-in-rule-163-and-conjectures-of-hofmann-barker-yurramendi-and",
+    "source": {
+      "bytes": 9134,
+      "sha256": "4ac5004aa02e528df2682c6176bab6429ef3a9811571a81557bb03fa4fb6e40d",
+      "url": "/api/v1/collected-papers/rule-163/files/source?version=2"
+    },
+    "title": "Finite seeds in Rule 163 and conjectures of Hofmann, Barker, Yurramendi and Spezia",
+    "versions": [
+      {
+        "changelog": null,
+        "previous_version": null,
+        "published_on": "2026-12-17T08:12:59.143919583Z",
+        "revision": "2",
+        "version": 2,
+        "version_label": null
+      }
+    ],
+    "work": "rule-163"
+  }
+}

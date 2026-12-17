@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this work, cite it."
+title: "Finite seeds in Rule 163 and conjectures of Hofmann, Barker, Yurramendi and Spezia"
+authors:
+  - name: "Haobo Ma"
+  - name: "Wenlin Zhang"
+date-released: "2026-12-17"
+version: "2"
+url: "https://mathesis-omega-research.apps.chrono-ai.fun/papers/rule-163?version=2"
+license: "CC-BY-4.0"

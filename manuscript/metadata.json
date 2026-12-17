@@ -1,0 +1,15 @@
+{
+  "id": "rule-163",
+  "revision": 2,
+  "problem_ids": ["rule-163"],
+  "topic": "Finite seeds in Rule 163 and their single-seed OEIS formulas",
+  "title": "Finite seeds in Rule 163 and conjectures of Hofmann, Barker, Yurramendi and Spezia",
+  "creators": [
+    {"name": "Haobo Ma", "affiliation": "ChronoAI Pte Ltd, Singapore"},
+    {"name": "Wenlin Zhang", "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore"}
+  ],
+  "abstract": "We give a written proof of Hofmann's even-subsequence conjecture in OEIS A392003 (rev. 30, Formula), also established in Genbox's formal proof, and the formulas of Barker and Yurramendi in Price's A266753 (rev. 49, Formula). The central word at time n >= 1 in single-seed Rule 163 is 100(10)^(n-1), with every exterior cell equal to 1. Reading the same word in base ten also proves the conjectured recurrence and generating functions of Barker and Spezia in A266752. For an arbitrary nonempty finite seed, we determine both extreme zero positions at every positive time, bound the time for each site to stabilize in a left-moving frame, and describe the limiting row by the blocks 01 and 001.",
+  "summary": "The written proofs establish the finite-seed dynamics and the single-seed formulas in every integer base at least two. The Lean declaration row_word proves the single-seed row invariant. The declaration result proves the even-subsequence identity and the four base-two formulas in its statement.",
+  "license": "cc-by-4.0",
+  "evidence_url": "https://github.com/the-omega-institute/trureturing/blob/d9193f3ab956aab93222e42d03f94aac3d1f5bc0/D5/S3/StatisticalMechanics/CellularAutomata/Rule163EvenSubsequence.lean"
+}
